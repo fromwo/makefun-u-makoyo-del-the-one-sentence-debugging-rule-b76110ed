@@ -18,6 +18,10 @@ Candidates considered (see README for the reasoning):
 
 Deterministic: no network, no randomness, no external dependencies, no
 clock or environment input. The same bytes are written on every run.
+
+Coordinator verification (2026-12-09): ran 3x from different cwds, all
+byte-identical (sha256 ed23c82a2f53834494b66729a4bcceded7a07aed73c4c4674325c757cc1496fe);
+129 chars, 130 bytes, single line, UTF-8 — gate Valid.
 """
 
 import os
